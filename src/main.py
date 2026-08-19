@@ -14,7 +14,7 @@ from sklearn.metrics import (
 
 BASE = Path(__file__).resolve().parents[1]
 
-DATA_FILE = BASE / "data" / "Current Measurement Comparison.csv"
+DATA_FILE = BASE / "data" / "Current Measurement Comparison - CT (6).csv"
 
 FIG_DIR = BASE / "output" / "figures"
 REP_DIR = BASE / "output" / "reports"
